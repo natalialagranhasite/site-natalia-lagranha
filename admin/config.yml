@@ -1,0 +1,131 @@
+backend:
+  name: turbo-github
+  branch: main
+  turbo_site_id: COLE_AQUI_O_SITE_ID_DO_DECAP_TURBO
+
+media_folder: "assets/uploads"
+public_folder: "/assets/uploads"
+
+site_url: "https://SEU-SITE.pages.dev"
+display_url: "https://SEU-SITE.pages.dev"
+
+collections:
+  - name: "site"
+    label: "Conteúdo do site"
+    files:
+      - name: "conteudo"
+        label: "Editar textos, agenda, fotos e contatos"
+        file: "content/site.json"
+        format: "json"
+        fields:
+          - label: "Página inicial"
+            name: "hero"
+            widget: "object"
+            fields:
+              - {label: "Chamada pequena", name: "eyebrow", widget: "string"}
+              - {label: "Título principal", name: "title", widget: "string"}
+              - {label: "Texto de apresentação", name: "description", widget: "text"}
+              - {label: "Foto de perfil", name: "profile_image", widget: "image", required: false}
+          - label: "Sobre mim"
+            name: "about"
+            widget: "object"
+            fields:
+              - {label: "Etiqueta", name: "eyebrow", widget: "string"}
+              - {label: "Título", name: "title", widget: "string"}
+              - {label: "Frase de destaque", name: "art", widget: "string"}
+              - label: "Parágrafos"
+                name: "paragraphs"
+                widget: "list"
+                field: {label: "Parágrafo", name: "paragraph", widget: "text"}
+          - label: "Agenda"
+            name: "agenda"
+            widget: "object"
+            fields:
+              - {label: "Texto de abertura", name: "intro", widget: "text"}
+              - label: "Yoga Restaurativo"
+                name: "restorative"
+                widget: "list"
+                fields:
+                  - {label: "Dia", name: "day", widget: "string"}
+                  - {label: "Horário", name: "time", widget: "string"}
+                  - {label: "Studio/local", name: "place", widget: "string"}
+              - label: "Hot Yoga"
+                name: "hot"
+                widget: "list"
+                fields:
+                  - {label: "Dia", name: "day", widget: "string"}
+                  - {label: "Horário", name: "time", widget: "string"}
+                  - {label: "Studio/local", name: "place", widget: "string"}
+              - {label: "Aulas online", name: "online", widget: "text"}
+              - {label: "Eventos abertos em grupo", name: "events", widget: "text"}
+              - {label: "Observação sobre finais de semana", name: "weekend_note", widget: "string"}
+          - label: "Aulas e serviços de Yoga"
+            name: "services"
+            widget: "object"
+            fields:
+              - {label: "Texto de abertura", name: "intro", widget: "text"}
+              - label: "Serviços"
+                name: "items"
+                widget: "list"
+                fields:
+                  - {label: "Categoria", name: "label", widget: "string", required: false}
+                  - {label: "Nome", name: "title", widget: "string"}
+                  - {label: "Descrição", name: "description", widget: "text"}
+          - label: "Eventos e experiências"
+            name: "experiences"
+            widget: "object"
+            fields:
+              - {label: "Texto de abertura", name: "intro", widget: "text"}
+              - label: "Experiências"
+                name: "items"
+                widget: "list"
+                fields:
+                  - {label: "Categoria", name: "label", widget: "string", required: false}
+                  - {label: "Nome", name: "title", widget: "string"}
+                  - {label: "Descrição", name: "description", widget: "text"}
+          - label: "Formações e estudos"
+            name: "formations"
+            widget: "object"
+            fields:
+              - {label: "Texto de abertura", name: "intro", widget: "text"}
+              - label: "Cursos e estudos (ordem do carrossel)"
+                name: "items"
+                widget: "list"
+                fields:
+                  - {label: "Tipo / carga horária", name: "kicker", widget: "string"}
+                  - {label: "Nome", name: "title", widget: "string"}
+                  - {label: "Instituição / professora", name: "provider", widget: "string"}
+                  - {label: "Descrição", name: "description", widget: "text", required: false}
+                  - {label: "Imagem de fundo", name: "image", widget: "image", required: false}
+          - label: "Educação financeira"
+            name: "finance"
+            widget: "object"
+            fields:
+              - {label: "Texto de abertura", name: "intro", widget: "text"}
+              - label: "Temas e serviços"
+                name: "items"
+                widget: "list"
+                fields:
+                  - {label: "Nome", name: "title", widget: "string"}
+                  - {label: "Descrição", name: "description", widget: "text"}
+          - label: "Galeria de fotos"
+            name: "gallery"
+            widget: "object"
+            fields:
+              - {label: "Texto de abertura", name: "intro", widget: "text"}
+              - label: "Fotos (ordem do carrossel)"
+                name: "images"
+                widget: "list"
+                fields:
+                  - {label: "Foto", name: "image", widget: "image"}
+                  - {label: "Texto alternativo", name: "alt", widget: "string", required: false}
+          - label: "Contato"
+            name: "contact"
+            widget: "object"
+            fields:
+              - {label: "Texto de abertura", name: "intro", widget: "text"}
+              - {label: "WhatsApp exibido", name: "whatsapp", widget: "string"}
+              - {label: "Link do WhatsApp", name: "whatsapp_url", widget: "string"}
+              - {label: "Instagram exibido", name: "instagram", widget: "string"}
+              - {label: "Link do Instagram", name: "instagram_url", widget: "string"}
+              - {label: "E-mail", name: "email", widget: "string"}

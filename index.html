@@ -1,0 +1,385 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Natalia Lagranha | Aulas de Yoga, Eventos e Yoga para Empresas</title>
+<meta name="description" content="Aulas de Vinyasa, Hot Yoga e Yoga Restaurativo em Campinas, particulares e online. Aulões, eventos, Yoga corporativo e educação financeira para professoras de Yoga.">
+<meta name="robots" content="index,follow">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Natalia Lagranha | Yoga e experiências">
+<meta property="og:description" content="Encontre sua prática: Vinyasa, Hot Yoga, Yoga Restaurativo, aulas particulares, eventos e experiências para empresas.">
+<meta name="theme-color" content="#173f34">
+<style>
+
+:root{
+ --g:#173f34;--g2:#214f41;--g3:#2d5d4d;--deep:#102f28;
+ --c:#f3efe5;--w:#f8f5ec;--s:#345f50;--t:#c58b6b;--gold:#d9bd79;
+ --ink:#f3efe5;--m:#d4ded5;--line:#547466;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--g);color:var(--c);font:16px/1.65 Arial,sans-serif}
+.wrap{width:min(1080px,calc(100% - 36px));margin:auto}
+nav{position:sticky;top:0;background:rgba(16,47,40,.97);border-bottom:1px solid var(--line);z-index:5}
+.nav{display:flex;justify-content:space-between;align-items:center;padding:14px 0;gap:20px}
+.logo{font:22px Georgia,serif;color:var(--c);text-decoration:none}
+.links{display:flex;gap:16px;flex-wrap:wrap}
+.links a{font-size:11px;letter-spacing:.08em;text-transform:uppercase;text-decoration:none;color:#dce5dc}
+.links a:hover{color:var(--gold)}
+.hero{background:var(--g);color:var(--c);padding:76px 0}
+.grid2{display:grid;grid-template-columns:1.1fr .9fr;gap:42px;align-items:center}
+.eyebrow{font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--t);font-weight:bold}
+.hero .eyebrow{color:var(--gold)}
+h1,h2,h3{font-family:Georgia,'Times New Roman',serif;font-weight:normal;line-height:1.12}
+h1{font-size:clamp(42px,6vw,68px);margin:18px 0}
+h2{font-size:clamp(33px,4vw,46px);color:var(--c);margin:10px 0 15px}
+h3{font-size:25px;color:var(--c);margin:8px 0}
+p{margin-top:0}
+.hero p{font-size:18px;color:#e2e8e0;max-width:580px}
+.visual{min-height:340px;background:var(--g2);border:1px solid #ffffff55;display:grid;place-items:center;text-align:center;padding:35px;position:relative;color:#e8eee7}
+.visual:before{content:"";position:absolute;inset:16px;border:1px solid #ffffff55;z-index:1;pointer-events:none}
+.profile-photo{padding:0;overflow:hidden}
+.profile-photo img{width:100%;height:100%;min-height:340px;position:absolute;inset:0;object-fit:cover;object-position:center 38%}
+.visual span{position:relative;font:25px Georgia;max-width:230px}
+.btn{display:inline-block;padding:12px 18px;border:1px solid var(--gold);color:var(--c);text-decoration:none;text-transform:uppercase;font-size:11px;letter-spacing:.1em;margin:8px 8px 0 0}
+.btn:hover{background:var(--gold);color:var(--deep)}
+.btn-primary{background:var(--gold);color:var(--deep);font-weight:bold}
+.cta-band{margin-top:28px;padding:24px 26px;background:var(--g3);border:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap}
+.cta-band p{margin:0;color:#eef0e8;max-width:650px}
+.contact-card a{font-size:17px;font-weight:bold}
+@media(max-width:600px){.hero{padding:48px 0}.hero .btn{display:block;text-align:center;margin:10px 0}.cta-band{align-items:flex-start}}
+
+section{padding:72px 0;background:var(--g)}
+.soft{background:var(--g2)}
+.head{max-width:720px;margin-bottom:30px}
+.head p,.muted{color:var(--m)}
+.about{display:grid;grid-template-columns:.7fr 1.3fr;gap:42px;align-items:center}
+.art{min-height:280px;background:var(--g3);display:flex;align-items:end;padding:28px;font:32px/1.2 Georgia;color:var(--c)}
+.about p{color:#e0e8e0}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.card{background:var(--g2);border:1px solid var(--line);padding:24px;color:var(--c)}
+.card small{color:var(--gold);text-transform:uppercase;letter-spacing:.1em}
+.card h3{color:var(--c)}
+.card p{color:#e0e8e0;font-size:14px;margin-bottom:0}
+.dark{background:var(--deep);color:var(--c)}
+.dark h2{color:var(--c)}
+.dark .head p{color:#dce5dd}
+.dark .card{background:#21483d;border-color:#547466}
+.dark .card h3{color:var(--c)}
+.dark .card p{color:#dce5dd}
+.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.photo{height:225px;background:var(--g3);display:grid;place-items:center;text-align:center;padding:16px;position:relative;overflow:hidden;color:var(--c);font:20px Georgia}
+.photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.upload{display:inline-block;background:var(--gold);color:var(--deep);padding:12px 16px;cursor:pointer;font-size:11px;text-transform:uppercase;letter-spacing:.08em}
+.upload input{display:none}
+.hint{font-size:12px;color:var(--m);margin-left:8px}
+.contact{background:var(--g2)}
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:30px}
+.contact-card{background:var(--g);border:1px solid var(--line);padding:17px 20px;margin-bottom:12px}
+.contact-card strong{display:block;font:21px Georgia;color:var(--c)}
+.contact-card small{color:#d5e0d7}
+.contact-card a{color:var(--gold);overflow-wrap:anywhere}
+footer{text-align:center;padding:22px;color:#cbd8ce;background:var(--deep);font-size:12px}
+.formation-section{background:var(--g2)}
+.course-carousel{position:relative}
+.course-track{position:relative;min-height:440px}
+.course-slide{position:absolute;inset:0;min-height:440px;overflow:hidden;display:flex;align-items:flex-end;opacity:0;visibility:hidden;transition:opacity .35s ease}
+.course-slide.active{opacity:1;visibility:visible;position:relative}
+.course-bg{position:absolute;inset:-12px;width:calc(100% + 24px);height:calc(100% + 24px);object-fit:cover;filter:blur(2px);transform:scale(1.04)}
+.course-shade{position:absolute;inset:0;background:linear-gradient(90deg,rgba(9,34,28,.82),rgba(13,43,35,.52) 60%,rgba(13,43,35,.28))}
+.course-content{position:relative;z-index:1;max-width:760px;padding:clamp(24px,5vw,54px);color:#fff}
+.course-kicker{color:var(--gold);text-transform:uppercase;letter-spacing:.16em;font-size:11px;font-weight:bold}
+.course-content h3{font-size:clamp(30px,4vw,44px);margin:12px 0}
+.course-content .course-provider{font-size:16px;color:#fff;font-weight:bold;margin-bottom:10px}
+.course-content p:last-child{color:#f0f1e9;max-width:690px;margin-bottom:0}
+.course-controls{display:flex;justify-content:center;align-items:center;gap:24px;margin-top:18px}
+.course-arrow{width:42px;height:42px;border:1px solid var(--gold);background:transparent;color:var(--gold);font-size:27px;cursor:pointer;border-radius:50%}
+.course-arrow:hover{background:var(--gold);color:var(--deep)}
+.course-dots{display:flex;gap:10px}
+.course-dot{width:9px;height:9px;border:0;border-radius:50%;background:#9bb1a3;cursor:pointer;padding:0}
+.course-dot.selected{background:var(--gold);transform:scale(1.3)}
+@media(max-width:760px){
+ .grid2,.about,.contact-grid{grid-template-columns:1fr}
+ .cards{grid-template-columns:repeat(2,1fr)}
+ .nav{align-items:flex-start;flex-direction:column}
+ .visual{min-height:250px}
+ .course-track,.course-slide{min-height:500px}
+ .course-content{padding:25px}
+}
+@media(max-width:540px){
+ .cards,.gallery{grid-template-columns:1fr}
+ .links{gap:10px}.links a{font-size:10px}
+ section{padding:54px 0}
+ .photo{height:250px}
+ .course-track,.course-slide{min-height:560px}
+}
+
+
+.agenda-groups{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.agenda-group{background:var(--g);border:1px solid var(--line);padding:26px 28px}
+.agenda-group-title{display:flex;align-items:center;gap:15px;padding-bottom:18px;border-bottom:1px solid var(--line);margin-bottom:4px}
+.agenda-mark{font:18px Georgia,serif;color:var(--gold);border:1px solid var(--line);width:42px;height:42px;display:grid;place-items:center;border-radius:50%;flex:none}
+.agenda-label{font-size:10px;text-transform:uppercase;letter-spacing:.15em;color:var(--gold)}
+.agenda-group-title h3{font-size:27px;margin:3px 0 0}
+.agenda-row{display:flex;justify-content:space-between;align-items:center;gap:15px;padding:15px 0;border-bottom:1px solid rgba(255,255,255,.12)}
+.agenda-row:last-child{border-bottom:0}
+.agenda-row strong{display:block;color:var(--c);font:20px Georgia,serif}
+.agenda-row small{display:block;color:var(--m);font-size:12px;margin-top:3px}
+.agenda-row b{color:var(--gold);font-size:17px;white-space:nowrap}
+.agenda-extra{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:20px}
+.agenda-extra-card{display:flex;gap:17px;align-items:flex-start;padding:23px;background:var(--g3);border:1px solid var(--line)}
+.agenda-extra-icon{font:30px Georgia,serif;color:var(--gold);line-height:1}
+.agenda-extra-card h3{font-size:23px;margin:0 0 7px}
+.agenda-extra-card p{color:#e0e8e0;font-size:14px;margin:0}
+.agenda-instagram{margin:22px 0 0;color:var(--m);font-size:14px}
+.agenda-instagram a{color:var(--gold);text-decoration:none}
+@media(max-width:760px){.agenda-groups,.agenda-extra{grid-template-columns:1fr}}
+
+
+.gallery-section{background:var(--g2)}
+.gallery-carousel{position:relative;max-width:1180px;margin:0 auto}
+.gallery-viewport{position:relative;height:clamp(300px,58vw,650px);overflow:hidden;background:var(--deep);border:1px solid var(--line)}
+.gallery-slide{position:absolute;inset:0;opacity:0;visibility:hidden;transition:opacity .8s ease}
+.gallery-slide.active{opacity:1;visibility:visible}
+.gallery-slide img{display:block;width:100%;height:100%;object-fit:contain;background:#173b31}
+.gallery-controls{display:flex;align-items:center;justify-content:center;gap:22px;padding-top:18px}
+.gallery-arrow{width:38px;height:38px;border:1px solid var(--line);border-radius:50%;background:transparent;color:var(--c);font:28px Georgia;line-height:1;cursor:pointer}
+.gallery-arrow:hover{background:var(--gold);color:var(--deep)}
+.gallery-dots{display:flex;align-items:center;justify-content:center;gap:8px;flex-wrap:wrap}
+.gallery-dot{width:7px;height:7px;border:0;border-radius:50%;padding:0;background:rgba(239,238,222,.35);cursor:pointer}
+.gallery-dot.selected{background:var(--gold);transform:scale(1.35)}
+@media(max-width:760px){.gallery-viewport{height:clamp(280px,78vw,500px)}.gallery-controls{gap:14px}}
+@media(prefers-reduced-motion:reduce){.gallery-slide{transition:none}}
+
+</style><script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Natalia Lagranha","jobTitle":"Professora de Yoga","email":"natalialagranha@gmail.com","sameAs":["https://www.instagram.com/yoga.comnati/"],"knowsAbout":["Vinyasa Yoga","Hot Yoga","Yoga Restaurativo","Yoga para empresas","Educação financeira para professoras de Yoga"]}</script>
+</head><body>
+<nav><div class="wrap nav"><a class="logo" href="#inicio">Natalia Lagranha</a><div class="links"><a href="#sobre">Sobre</a><a href="#agenda">Agenda</a><a href="#yoga">Yoga</a><a href="#experiencias">Experiências</a><a href="#formacao">Formação</a><a href="#galeria">Galeria</a><a href="#financeiro">Educação financeira</a><a href="#contato">Contato</a></div></div></nav>
+<header class="hero" id="inicio"><div class="wrap grid2"><div><div class="eyebrow">AULAS • EVENTOS • EXPERIÊNCIAS</div><h1>Encontre sua prática. Cultive força, presença e equilíbrio.</h1><p>Aulas de Vinyasa, Hot Yoga e Yoga Restaurativo em studios, particulares e online. Também crio aulas especiais, eventos e experiências de Yoga para empresas e grupos.</p><a class="btn btn-primary" href="https://wa.me/5511974801090?text=Ol%C3%A1%2C%20Nati!%20Quero%20saber%20mais%20sobre%20suas%20aulas%20de%20Yoga." target="_blank" rel="noopener">Quero agendar uma aula</a><a class="btn" href="#agenda">Ver horários e locais</a></div><div class="visual profile-photo"><img src="assets/image-01.jpg" alt="Natalia Lagranha em uma prática de Yoga ao ar livre"></div></div></header>
+<section id="sobre" data-cms-section="about"><div class="wrap about"><div class="art">Presença no corpo.<br>Espaço para respirar.</div><div><div class="eyebrow">Sobre mim</div><h2>Prazer, sou Natalia.</h2><p>Sou professora de Yoga, formada em Economia e Relações Internacionais. Minha trajetória no Yoga nasceu de uma busca pessoal por mais conexão e equilíbrio e se transformou em um caminho de ensino e partilha.</p><p>Conduzo práticas em studios, aulas particulares e experiências para diferentes públicos. Sigo aprofundando meus estudos em filosofia do Yoga, movimento somático, budismo e técnicas de ensino.</p><p>Também levo minha formação em Economia para a comunidade de Yoga, com projetos de educação e planejamento financeiro para professoras que desejam organizar sua vida financeira e desenvolver uma carreira sustentável.</p></div></div></section>
+
+
+<section class="soft" id="agenda" data-cms-section="agenda"><div class="wrap">
+  <div class="head">
+    <div class="eyebrow">Agenda semanal</div>
+    <h2>Pratique comigo.</h2>
+    <p>Encontre uma prática para o seu momento. Confira os horários regulares nos studios ou acompanhe o Instagram para saber das próximas aulas online e encontros abertos.</p>
+  </div>
+
+  <div class="agenda-groups">
+    <article class="agenda-group">
+      <div class="agenda-group-title">
+        <span class="agenda-mark">01</span>
+        <div><div class="agenda-label">Aulas regulares</div><h3>Yoga Restaurativo</h3></div>
+      </div>
+      <div class="agenda-row"><div><strong>Segunda-feira</strong><small>@awake.yoga · Unidade Barão Geraldo</small></div><b>19h45</b></div>
+      <div class="agenda-row"><div><strong>Terça-feira</strong><small>@surya.hotyoga</small></div><b>19h45</b></div>
+      <div class="agenda-row"><div><strong>Sexta-feira</strong><small>@surya.hotyoga</small></div><b>18h30</b></div>
+    </article>
+
+    <article class="agenda-group">
+      <div class="agenda-group-title">
+        <span class="agenda-mark">02</span>
+        <div><div class="agenda-label">Aulas regulares</div><h3>Hot Yoga</h3></div>
+      </div>
+      <div class="agenda-row"><div><strong>Terça-feira</strong><small>@surya.hotyoga</small></div><b>18h30</b></div>
+      <div class="agenda-row"><div><strong>Quarta-feira</strong><small>@surya.hotyoga</small></div><b>17h10</b></div>
+      <div class="agenda-row"><div><strong>Sexta-feira</strong><small>@surya.hotyoga</small></div><b>17h10</b></div>
+    </article>
+  </div>
+
+  <div class="agenda-extra">
+    <article class="agenda-extra-card">
+      <div class="agenda-extra-icon">⌂</div>
+      <div><h3>Aulas online</h3><p>Práticas online para você incluir o Yoga na sua rotina, onde estiver. Consulte a disponibilidade e os próximos horários pelo Instagram.</p></div>
+    </article>
+    <article class="agenda-extra-card">
+      <div class="agenda-extra-icon">✺</div>
+      <div><h3>Eventos abertos em grupo</h3><p>Aulões, práticas especiais e encontros abertos. As datas, locais e inscrições são divulgados no Instagram.</p></div>
+    </article>
+  </div>
+  <p class="agenda-instagram">Aulas online, eventos abertos em grupo e horários alternados aos finais de semana são divulgados no Instagram <a href="https://www.instagram.com/yoga.comnati/" target="_blank" rel="noopener">@yoga.comnati</a>. Para aulas particulares, consulte disponibilidade pelo WhatsApp.</p>
+</div></section>
+
+
+<section class="soft" id="yoga" data-cms-section="services"><div class="wrap"><div class="head"><div class="eyebrow">01 • Aulas e práticas de Yoga</div><h2>Escolha como quer praticar.</h2><p>Do primeiro contato à prática, alinhamos formato, objetivos e ritmo: aulas em studios, particulares ou online, para pessoas e grupos.</p></div><div class="cards">
+<article class="card"><small>01 / Dinâmica</small><h3>Vinyasa Yoga</h3><p>Movimentos conectados à respiração em sequências fluidas, cultivando presença, coordenação e consciência corporal.</p></article>
+<article class="card"><small>02 / Restaurativa</small><h3>Yoga Restaurativo</h3><p>Posturas apoiadas por acessórios e permanências confortáveis para desacelerar, relaxar e cultivar descanso.</p></article>
+<article class="card"><small>03 / Personalizada</small><h3>Aulas particulares</h3><p>Práticas individuais ou para pequenos grupos, presenciais ou online, construídas a partir dos objetivos dos participantes.</p></article>
+<article class="card"><small>04 / Comunidade</small><h3>Aulas em studios</h3><p>Aulas regulares em grupo, com propostas adequadas à grade, ao espaço e ao perfil dos praticantes.</p></article>
+<article class="card"><small>05 / Online</small><h3>Prática à distância</h3><p>Aulas online para incluir o Yoga na rotina, com orientação e adaptações possíveis para praticar de casa.</p></article>
+<article class="card"><small>06 / Sob medida</small><h3>Práticas para grupos</h3><p>Aulas planejadas para grupos de amigos, famílias e encontros especiais, conforme a proposta de cada ocasião.</p></article>
+</div><div class="cta-band"><p>Quer começar com uma aula ou entender qual prática combina com seu momento?</p><a class="btn btn-primary" href="https://wa.me/5511974801090?text=Ol%C3%A1%2C%20Nati!%20Quero%20conhecer%20suas%20aulas." target="_blank" rel="noopener">Conversar sobre aulas</a></div></div></section>
+
+<section id="formacao" class="formation-section" data-cms-section="formations">
+  <div class="wrap">
+    <div class="head">
+      <div class="eyebrow">Formação e estudos</div>
+      <h2>Conhecimento que sustenta a prática.</h2>
+      <p>Minha formação reúne estudos, experiências e aprofundamentos que alimentam a maneira como conduzo as aulas.</p>
+    </div>
+    <div class="course-carousel" aria-label="Carrossel de formações">
+      <div class="course-track">
+
+    <article class="course-slide active" data-slide="0" aria-hidden="false">
+      <img class="course-bg" src="assets/image-02.jpg" alt="" aria-hidden="true">
+      <div class="course-shade"></div>
+      <div class="course-content">
+        <div class="course-kicker">Formação • 200 horas</div>
+        <h3>Vinyasa Multidimensional</h3>
+        <p class="course-provider">Curso de formação ministrado por Raquel Peres.</p>
+        <p>Estudo de filosofia do Yoga, mitologia, anatomia e psicologia aplicada ao Yoga, pranayamas, meditação, técnicas de ensino, sequenciamento de asanas e alinhamentos, além de Ayurveda aplicado ao Yoga.</p>
+      </div>
+    </article>
+
+    <article class="course-slide" data-slide="1" aria-hidden="true">
+      <img class="course-bg" src="assets/image-03.jpg" alt="" aria-hidden="true">
+      <div class="course-shade"></div>
+      <div class="course-content">
+        <div class="course-kicker">Formação • 20 horas</div>
+        <h3>Yoga Restaurativo</h3>
+        <p class="course-provider">Curso de formação com Raquel Peres.</p>
+        <p>Estudos de psicologia, sistema nervoso, uso de acessórios e abordagem voltada aos desafios dos alunos. Atualmente, atuo como assistente neste curso.</p>
+      </div>
+    </article>
+
+    <article class="course-slide" data-slide="2" aria-hidden="true">
+      <img class="course-bg" src="assets/image-04.jpg" alt="" aria-hidden="true">
+      <div class="course-shade"></div>
+      <div class="course-content">
+        <div class="course-kicker">Em andamento</div>
+        <h3>Especialização em Yin Yoga</h3>
+        <p class="course-provider">Intu Vinyasa School.</p>
+        <p>Especialização em andamento, ampliando os estudos e recursos para conduzir práticas de Yin Yoga.</p>
+      </div>
+    </article>
+      
+        <article class="course-slide" data-slide="3" aria-hidden="true">
+          <img class="course-bg" src="assets/image-05.jpg" alt="" aria-hidden="true">
+          <div class="course-shade"></div>
+          <div class="course-content">
+            <div class="course-kicker">Workshop</div>
+            <h3>Workshop de Transição de Carreira</h3>
+            <p>Com Patrícia Dabus.</p>
+          </div>
+        </article>
+
+        <article class="course-slide" data-slide="4" aria-hidden="true">
+          <img class="course-bg" src="assets/image-06.jpg" alt="" aria-hidden="true">
+          <div class="course-shade"></div>
+          <div class="course-content">
+            <div class="course-kicker">Mentoria</div>
+            <h3>Mentoria para Professores de Yoga</h3>
+            <p>Com Ludmila Azevedo e Raquel Peres.</p>
+          </div>
+        </article>
+
+        <article class="course-slide" data-slide="5" aria-hidden="true">
+          <img class="course-bg" src="assets/image-07.jpg" alt="" aria-hidden="true">
+          <div class="course-shade"></div>
+          <div class="course-content">
+            <div class="course-kicker">Estudo continuado</div>
+            <h3>Grupos de Estudos de Yoga Somático</h3>
+            <p>Com Raquel Peres.</p>
+          </div>
+        </article>
+
+        <article class="course-slide" data-slide="6" aria-hidden="true">
+          <img class="course-bg" src="assets/image-08.jpg" alt="" aria-hidden="true">
+          <div class="course-shade"></div>
+          <div class="course-content">
+            <div class="course-kicker">Workshops</div>
+            <h3>“Ceder ao Chão” e “Segurança no Corpo”</h3>
+            <p>Workshops com Sabrina Schwab.</p>
+          </div>
+        </article>
+
+        <article class="course-slide" data-slide="7" aria-hidden="true">
+          <img class="course-bg" src="assets/image-09.jpg" alt="" aria-hidden="true">
+          <div class="course-shade"></div>
+          <div class="course-content">
+            <div class="course-kicker">Estudos</div>
+            <h3>Segurança no Corpo e nas Relações</h3>
+            <p>Estudos de segurança no corpo e segurança nas relações com Sabrina Schwab.</p>
+          </div>
+        </article>
+      </div>
+      <div class="course-controls">
+        <button class="course-arrow" type="button" id="coursePrev" aria-label="Formação anterior">‹</button>
+        <div class="course-dots" aria-label="Selecionar formação">
+          <button class="course-dot selected" type="button" data-go="0" aria-label="Vinyasa Multidimensional"></button>
+          <button class="course-dot" type="button" data-go="1" aria-label="Yoga Restaurativo"></button>
+          <button class="course-dot" type="button" data-go="2" aria-label="Especialização em Yin Yoga"></button>
+<button class="course-dot" type="button" data-go="3" aria-label="Workshop de Transição de Carreira"></button>
+<button class="course-dot" type="button" data-go="4" aria-label="Mentoria para Professores de Yoga"></button>
+<button class="course-dot" type="button" data-go="5" aria-label="Grupos de Estudos de Yoga Somático"></button>
+<button class="course-dot" type="button" data-go="6" aria-label="“Ceder ao Chão” e “Segurança no Corpo”"></button>
+<button class="course-dot" type="button" data-go="7" aria-label="Segurança no Corpo e nas Relações"></button>
+        </div>
+        <button class="course-arrow" type="button" id="courseNext" aria-label="Próxima formação">›</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="experiencias" data-cms-section="experiences"><div class="wrap"><div class="head"><div class="eyebrow">02 • Experiências e eventos</div><h2>Leve o Yoga para o seu espaço.</h2><p>Aulas especiais e experiências pensadas para o público, o espaço e o propósito do encontro — de eventos intimistas a ações corporativas.</p></div><div class="cards">
+<article class="card"><small>01 / Temáticos</small><h3>Aulões especiais</h3><p>Práticas com temas, trilhas sonoras e propostas criativas: nascer do sol, sunset, lua cheia e datas comemorativas.</p></article>
+<article class="card"><small>02 / Aprendizado</small><h3>Workshops e vivências</h3><p>Encontros de aprofundamento sobre prática, respiração, filosofia do Yoga e consciência corporal.</p></article>
+<article class="card"><small>03 / Corporativo</small><h3>Yoga para empresas</h3><p>Aulas e experiências de Yoga, respiração e pausas conscientes para equipes, escritórios e encontros corporativos.</p></article>
+<article class="card"><small>04 / Hospitalidade</small><h3>Yoga em hotéis</h3><p>Práticas para hóspedes que desejam incluir movimento, bem-estar e um momento de presença durante a estadia.</p></article>
+<article class="card"><small>06 / Colaborações</small><h3>Eventos e parcerias</h3><p>Aulas em festivais, celebrações, encontros de comunidade e ativações com marcas alinhadas a movimento e bem-estar.</p></article>
+</div><div class="cta-band"><p>Organizando um evento, encontro ou ação para sua equipe? Vamos desenhar uma experiência de Yoga para esse contexto.</p><a class="btn btn-primary" href="https://wa.me/5511974801090?text=Ol%C3%A1%2C%20Nati!%20Quero%20conversar%20sobre%20Yoga%20para%20um%20evento%20ou%20empresa." target="_blank" rel="noopener">Planejar uma experiência</a></div></div></section>
+
+<section class="gallery-section" id="galeria" data-cms-section="gallery">
+  <div class="wrap">
+    <div class="head">
+      <div class="eyebrow">Galeria</div>
+      <h2>Momentos de prática.</h2>
+      <p>Um pouco das aulas, encontros e experiências que compartilhamos.</p>
+    </div>
+    <div class="gallery-carousel" aria-label="Galeria de fotos de aulas e eventos">
+      <div class="gallery-viewport">
+        <div class="gallery-slide active" aria-hidden="false"><img src="assets/image-10.jpg" alt="Registro de uma prática de Yoga"></div><div class="gallery-slide" aria-hidden="true"><img src="assets/image-11.jpg" alt="Registro de uma prática de Yoga"></div><div class="gallery-slide" aria-hidden="true"><img src="assets/image-12.jpg" alt="Registro de uma prática de Yoga"></div><div class="gallery-slide" aria-hidden="true"><img src="assets/image-13.jpg" alt="Registro de uma prática de Yoga"></div><div class="gallery-slide" aria-hidden="true"><img src="assets/image-14.jpg" alt="Registro de uma prática de Yoga"></div><div class="gallery-slide" aria-hidden="true"><img src="assets/image-15.jpg" alt="Registro de uma prática de Yoga"></div><div class="gallery-slide" aria-hidden="true"><img src="assets/image-16.jpg" alt="Registro de uma prática de Yoga"></div><div class="gallery-slide" aria-hidden="true"><img src="assets/image-17.jpg" alt="Registro de uma prática de Yoga"></div><div class="gallery-slide" aria-hidden="true"><img src="assets/image-18.jpg" alt="Registro de uma prática de Yoga"></div><div class="gallery-slide" aria-hidden="true"><img src="assets/image-19.jpg" alt="Registro de uma prática de Yoga"></div>
+      </div>
+      <div class="gallery-controls">
+        <button class="gallery-arrow" type="button" id="galleryPrev" aria-label="Foto anterior">‹</button>
+        <div class="gallery-dots" id="galleryDots" aria-label="Selecionar foto">
+          <button class="gallery-dot selected" type="button" data-gallery-go="0" aria-label="Ir para foto 1"></button><button class="gallery-dot" type="button" data-gallery-go="1" aria-label="Ir para foto 2"></button><button class="gallery-dot" type="button" data-gallery-go="2" aria-label="Ir para foto 3"></button><button class="gallery-dot" type="button" data-gallery-go="3" aria-label="Ir para foto 4"></button><button class="gallery-dot" type="button" data-gallery-go="4" aria-label="Ir para foto 5"></button><button class="gallery-dot" type="button" data-gallery-go="5" aria-label="Ir para foto 6"></button><button class="gallery-dot" type="button" data-gallery-go="6" aria-label="Ir para foto 7"></button><button class="gallery-dot" type="button" data-gallery-go="7" aria-label="Ir para foto 8"></button><button class="gallery-dot" type="button" data-gallery-go="8" aria-label="Ir para foto 9"></button><button class="gallery-dot" type="button" data-gallery-go="9" aria-label="Ir para foto 10"></button>
+        </div>
+        <button class="gallery-arrow" type="button" id="galleryNext" aria-label="Próxima foto">›</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="dark" id="financeiro" data-cms-section="finance"><div class="wrap"><div class="head"><div class="eyebrow" style="color:var(--gold)">03 • Educação financeira</div><h2>Desenvolvimento para professoras de Yoga.</h2><p>Uma carreira sustentável também precisa de cuidado com a vida financeira. Minha formação em Economia se conecta à realidade de quem trabalha com Yoga.</p></div><div class="cards">
+<article class="card"><h3>Planejamento financeiro</h3><p>Organização da vida financeira para trazer clareza sobre receitas, despesas, objetivos e decisões.</p></article>
+<article class="card"><h3>Carreira sustentável</h3><p>Ferramentas para professoras que desejam estruturar seus serviços e construir uma relação mais consciente com o dinheiro.</p></article>
+<article class="card"><h3>Temas e formatos</h3><p>Organização financeira, precificação de aulas, planejamento de renda e metas, cursos, workshops e encontros em grupo.</p></article>
+</div></div></section>
+
+<section class="contact" id="contato" data-cms-section="contact"><div class="wrap contact-grid"><div><div class="eyebrow">Contato</div><h2>Vamos conversar sobre sua próxima prática?</h2><p class="muted">Me conte o que você procura: uma aula regular, uma prática particular, um evento especial ou Yoga para sua equipe. Vamos encontrar o melhor formato.</p></div><div><div class="contact-card"><strong>WhatsApp</strong><small>Agendamentos e propostas</small><br><a href="https://wa.me/5511974801090" target="_blank" rel="noopener">+55 11 97480-1090</a></div><div class="contact-card"><strong>Instagram</strong><small>Acompanhe aulas e novidades</small><br><a href="https://www.instagram.com/yoga.comnati/" target="_blank" rel="noopener">@yoga.comnati</a></div><div class="contact-card"><strong>E-mail</strong><small>Parcerias, empresas e informações</small><br><a href="mailto:natalialagranha@gmail.com">natalialagranha@gmail.com</a></div></div></div></section>
+<footer>© <span id="year"></span> Natalia Lagranha • Yoga, Experiências & Desenvolvimento · <a href="/admin/" style="color:inherit;opacity:.6">Área administrativa</a></footer>
+
+
+<script>
+const yearNode=document.getElementById('year'); if(yearNode) yearNode.textContent=new Date().getFullYear();
+const wa='https://wa.me/5511974801090';
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const cardGrid=(items,labels=true)=>`<div class="cards">${items.map((x,i)=>`<article class="card">${labels&&x.label?`<small>${esc(x.label)}</small>`:''}<h3>${esc(x.title)}</h3><p>${esc(x.description)}</p></article>`).join('')}</div>`;
+function renderCourses(items){const track=document.querySelector('.course-track');if(!track)return;track.innerHTML=items.map((x,i)=>`<article class="course-slide${i===0?' active':''}" data-slide="${i}" aria-hidden="${i===0?'false':'true'}"><img class="course-bg" src="${esc(x.image||'')}" alt="" aria-hidden="true"><div class="course-shade"></div><div class="course-content"><div class="course-kicker">${esc(x.kicker)}</div><h3>${esc(x.title)}</h3><p class="course-provider">${esc(x.provider)}</p>${x.description?`<p>${esc(x.description)}</p>`:''}</div></article>`).join('');const dots=document.querySelector('.course-dots');dots.innerHTML=items.map((x,i)=>`<button class="course-dot${i===0?' selected':''}" type="button" data-go="${i}" aria-label="${esc(x.title)}"></button>`).join('');let cur=0;const slides=[...track.children],ds=[...dots.children];function show(i){cur=(i+slides.length)%slides.length;slides.forEach((s,j)=>{s.classList.toggle('active',j===cur);s.setAttribute('aria-hidden',j===cur?'false':'true')});ds.forEach((d,j)=>d.classList.toggle('selected',j===cur))}document.getElementById('coursePrev').onclick=()=>show(cur-1);document.getElementById('courseNext').onclick=()=>show(cur+1);ds.forEach(d=>d.onclick=()=>show(+d.dataset.go));}
+function renderGallery(images){const viewport=document.querySelector('.gallery-viewport'),dots=document.getElementById('galleryDots');if(!viewport||!images?.length)return;viewport.innerHTML=images.map((x,i)=>`<div class="gallery-slide${i===0?' active':''}" aria-hidden="${i===0?'false':'true'}"><img src="${esc(x.image)}" alt="${esc(x.alt||'Registro de uma prática de Yoga')}" loading="${i===0?'eager':'lazy'}"></div>`).join('');dots.innerHTML=images.map((x,i)=>`<button class="gallery-dot${i===0?' selected':''}" type="button" data-gallery-go="${i}" aria-label="Ir para foto ${i+1}"></button>`).join('');const slides=[...viewport.children],ds=[...dots.children];let cur=0,timer;function show(i){cur=(i+slides.length)%slides.length;slides.forEach((s,j)=>{s.classList.toggle('active',j===cur);s.setAttribute('aria-hidden',j===cur?'false':'true')});ds.forEach((d,j)=>d.classList.toggle('selected',j===cur))}function start(){clearInterval(timer);if(!matchMedia('(prefers-reduced-motion: reduce)').matches)timer=setInterval(()=>show(cur+1),4200)}document.getElementById('galleryPrev').onclick=()=>{show(cur-1);start()};document.getElementById('galleryNext').onclick=()=>{show(cur+1);start()};ds.forEach(d=>d.onclick=()=>{show(+d.dataset.galleryGo);start()});const carousel=document.querySelector('.gallery-carousel');carousel.onmouseenter=()=>clearInterval(timer);carousel.onmouseleave=start;carousel.onfocusin=()=>clearInterval(timer);carousel.onfocusout=start;start();}
+function renderAgenda(a){const groups=document.querySelector('.agenda-groups');if(groups){const group=(n,title,items)=>`<article class="agenda-group"><div class="agenda-group-title"><span class="agenda-mark">${n}</span><div><div class="agenda-label">Aulas regulares</div><h3>${title}</h3></div></div>${items.map(x=>`<div class="agenda-row"><div><strong>${esc(x.day)}</strong><small>${esc(x.place)}</small></div><b>${esc(x.time)}</b></div>`).join('')}</article>`;groups.innerHTML=group('01','Yoga Restaurativo',a.restorative)+group('02','Hot Yoga',a.hot)}const extra=document.querySelector('.agenda-extra');if(extra){const h=extra.querySelectorAll('p');if(h[0])h[0].textContent=a.online;if(h[1])h[1].textContent=a.events}}
+async function loadSiteContent(){try{const r=await fetch('content/site.json',{cache:'no-store'});if(!r.ok)return;const d=await r.json();
+const hero=document.querySelector('.hero');if(hero){hero.querySelector('.eyebrow').textContent=d.hero.eyebrow;hero.querySelector('h1').textContent=d.hero.title;hero.querySelector('p').textContent=d.hero.description;const img=hero.querySelector('.profile-photo img');if(img&&d.hero.profile_image)img.src=d.hero.profile_image}
+const about=document.querySelector('#sobre');if(about){about.querySelector('.art').textContent=d.about.art;const rhs=about.querySelector('.about>div:last-child');rhs.querySelector('.eyebrow').textContent=d.about.eyebrow;rhs.querySelector('h2').textContent=d.about.title;rhs.querySelectorAll('p').forEach((p,i)=>{if(d.about.paragraphs[i]!==undefined)p.textContent=d.about.paragraphs[i]})}
+const agenda=document.querySelector('#agenda');if(agenda){agenda.querySelector('.head p').textContent=d.agenda.intro;renderAgenda(d.agenda);const note=agenda.querySelector('.agenda-instagram');if(note)note.innerHTML=esc(d.agenda.weekend_note||'Acompanhe horários e novidades no Instagram.')+' <a href="https://www.instagram.com/yoga.comnati/" target="_blank" rel="noopener">'+esc(d.contact.instagram)+'</a>. Para aulas particulares, consulte disponibilidade pelo WhatsApp.'}
+const yoga=document.querySelector('#yoga');if(yoga){yoga.querySelector('.head p').textContent=d.services.intro;yoga.querySelector('.cards').outerHTML=cardGrid(d.services.items)}
+const exp=document.querySelector('#experiencias');if(exp){exp.querySelector('.head p').textContent=d.experiences.intro;exp.querySelector('.cards').outerHTML=cardGrid(d.experiences.items)}
+const form=document.querySelector('#formacao');if(form){form.querySelector('.head p').textContent=d.formations.intro;renderCourses(d.formations.items)}
+const finance=document.querySelector('#financeiro');if(finance){finance.querySelector('.head p').textContent=d.finance.intro;finance.querySelector('.cards').outerHTML=cardGrid(d.finance.items,false)}
+const gal=document.querySelector('#galeria');if(gal){gal.querySelector('.head p').textContent=d.gallery.intro;renderGallery(d.gallery.images)}
+const contact=document.querySelector('#contato');if(contact){contact.querySelector('.muted').textContent=d.contact.intro;const links=contact.querySelectorAll('.contact-card a');links[0].textContent=d.contact.whatsapp;links[0].href=d.contact.whatsapp_url;links[1].textContent=d.contact.instagram;links[1].href=d.contact.instagram_url;links[2].textContent=d.contact.email;links[2].href='mailto:'+d.contact.email}
+}catch(e){console.warn('Não foi possível carregar conteúdo editável; exibindo conteúdo padrão.',e)}}
+loadSiteContent();
+</script>
+
+
+</body></html>

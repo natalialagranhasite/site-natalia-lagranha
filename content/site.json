@@ -1,0 +1,264 @@
+{
+  "hero": {
+    "eyebrow": "AULAS • EVENTOS • EXPERIÊNCIAS",
+    "title": "Encontre sua prática. Cultive força, presença e equilíbrio.",
+    "description": "Aulas de Vinyasa, Hot Yoga e Yoga Restaurativo em studios, particulares e online. Também crio aulas especiais, eventos e experiências de Yoga para empresas e grupos.",
+    "profile_image": "/assets/image-01.jpg"
+  },
+  "about": {
+    "eyebrow": "Sobre mim",
+    "title": "Prazer, sou Natalia.",
+    "art": "Presença no corpo. Espaço para respirar.",
+    "paragraphs": [
+      "Sou professora de Yoga, formada em Economia e Relações Internacionais. Minha trajetória no Yoga nasceu de uma busca pessoal por mais conexão e equilíbrio e se transformou em um caminho de ensino e partilha.",
+      "Conduzo práticas em studios, aulas particulares e experiências para diferentes públicos. Sigo aprofundando meus estudos em filosofia do Yoga, movimento somático, budismo e técnicas de ensino.",
+      "Também levo minha formação em Economia para a comunidade de Yoga, com projetos de educação e planejamento financeiro para professoras que desejam organizar sua vida financeira e desenvolver uma carreira sustentável."
+    ]
+  },
+  "agenda": {
+    "intro": "Encontre uma prática para o seu momento. Confira os horários regulares nos studios ou acompanhe o Instagram para saber das próximas aulas online e encontros abertos.",
+    "restorative": [
+      {
+        "day": "Segunda-feira",
+        "time": "19h45",
+        "place": "@awake.yoga · Unidade Barão Geraldo"
+      },
+      {
+        "day": "Terça-feira",
+        "time": "19h45",
+        "place": "@surya.hotyoga"
+      },
+      {
+        "day": "Sexta-feira",
+        "time": "18h30",
+        "place": "@surya.hotyoga"
+      }
+    ],
+    "hot": [
+      {
+        "day": "Terça-feira",
+        "time": "18h30",
+        "place": "@surya.hotyoga"
+      },
+      {
+        "day": "Quarta-feira",
+        "time": "17h10",
+        "place": "@surya.hotyoga"
+      },
+      {
+        "day": "Sexta-feira",
+        "time": "17h10",
+        "place": "@surya.hotyoga"
+      }
+    ],
+    "online": "Práticas online para você incluir o Yoga na sua rotina, onde estiver. Consulte a disponibilidade e os próximos horários pelo Instagram.",
+    "events": "Aulões, práticas especiais e encontros abertos. As datas, locais e inscrições são divulgados no Instagram.",
+    "weekend_note": "Aos finais de semana, há aulas em horários alternados, divulgados no Instagram."
+  },
+  "services": {
+    "intro": "Do primeiro contato à prática, alinhamos formato, objetivos e ritmo: aulas em studios, particulares ou online, para pessoas e grupos.",
+    "items": [
+      {
+        "label": "01 / Dinâmica",
+        "title": "Vinyasa Yoga",
+        "description": "Movimentos conectados à respiração em sequências fluidas, cultivando presença, coordenação e consciência corporal."
+      },
+      {
+        "label": "02 / Energia e calor",
+        "title": "Hot Yoga",
+        "description": "Prática em ambiente aquecido, com sequências que integram movimento, respiração e foco."
+      },
+      {
+        "label": "03 / Dinâmica intensa",
+        "title": "Power Vinyasa",
+        "description": "Uma prática dinâmica e desafiadora, com sequências criativas que desenvolvem força, estabilidade e presença."
+      },
+      {
+        "label": "02 / Restaurativa",
+        "title": "Yoga Restaurativo",
+        "description": "Posturas apoiadas por acessórios e permanências confortáveis para desacelerar, relaxar e cultivar descanso."
+      },
+      {
+        "label": "03 / Personalizada",
+        "title": "Aulas particulares",
+        "description": "Práticas individuais ou para pequenos grupos, presenciais ou online, construídas a partir dos objetivos dos participantes."
+      },
+      {
+        "label": "04 / Comunidade",
+        "title": "Aulas em studios",
+        "description": "Aulas regulares em grupo, com propostas adequadas à grade, ao espaço e ao perfil dos praticantes."
+      },
+      {
+        "label": "05 / Online",
+        "title": "Prática à distância",
+        "description": "Aulas online para incluir o Yoga na rotina, com orientação e adaptações possíveis para praticar de casa."
+      },
+      {
+        "label": "06 / Sob medida",
+        "title": "Práticas para grupos",
+        "description": "Aulas planejadas para grupos de amigos, famílias e encontros especiais, conforme a proposta de cada ocasião."
+      }
+    ]
+  },
+  "experiences": {
+    "intro": "Aulas especiais e experiências pensadas para o público, o espaço e o propósito do encontro — de eventos intimistas a ações corporativas.",
+    "items": [
+      {
+        "label": "01 / Temáticos",
+        "title": "Aulões especiais",
+        "description": "Práticas com temas, trilhas sonoras e propostas criativas: nascer do sol, sunset, lua cheia e datas comemorativas."
+      },
+      {
+        "label": "02 / Aprendizado",
+        "title": "Workshops e vivências",
+        "description": "Encontros de aprofundamento sobre prática, respiração, filosofia do Yoga e consciência corporal."
+      },
+      {
+        "label": "03 / Corporativo",
+        "title": "Yoga para empresas",
+        "description": "Aulas e experiências de Yoga, respiração e pausas conscientes para equipes, escritórios e encontros corporativos."
+      },
+      {
+        "label": "04 / Hospitalidade",
+        "title": "Yoga em hotéis",
+        "description": "Práticas para hóspedes que desejam incluir movimento, bem-estar e um momento de presença durante a estadia."
+      },
+      {
+        "label": "05 / Colaborações",
+        "title": "Eventos e parcerias",
+        "description": "Aulas em festivais, celebrações, encontros de comunidade e ativações com marcas alinhadas a movimento e bem-estar."
+      }
+    ]
+  },
+  "formations": {
+    "intro": "Minha formação reúne estudos, experiências e aprofundamentos que alimentam a maneira como conduzo as aulas.",
+    "items": [
+      {
+        "kicker": "Formação • 200 horas",
+        "title": "Vinyasa Multidimensional",
+        "provider": "Curso de formação ministrado por Raquel Peres.",
+        "description": "Estudo de filosofia do Yoga, mitologia, anatomia e psicologia aplicada ao Yoga, pranayamas, meditação, técnicas de ensino, sequenciamento de asanas e alinhamentos, além de Ayurveda aplicado ao Yoga.",
+        "image": "/assets/image-02.jpg"
+      },
+      {
+        "kicker": "Formação • 20 horas",
+        "title": "Yoga Restaurativo",
+        "provider": "Curso de formação com Raquel Peres.",
+        "description": "Estudos de psicologia, sistema nervoso, uso de acessórios e abordagem voltada aos desafios dos alunos. Atualmente, atuo como assistente neste curso.",
+        "image": "/assets/image-03.jpg"
+      },
+      {
+        "kicker": "Em andamento",
+        "title": "Especialização em Yin Yoga",
+        "provider": "Intu Vinyasa School.",
+        "description": "Especialização em andamento, ampliando os estudos e recursos para conduzir práticas de Yin Yoga.",
+        "image": "/assets/image-04.jpg"
+      },
+      {
+        "kicker": "Workshop",
+        "title": "Workshop de Transição de Carreira",
+        "provider": "Com Patrícia Dabus.",
+        "description": "",
+        "image": "/assets/image-05.jpg"
+      },
+      {
+        "kicker": "Mentoria",
+        "title": "Mentoria para Professores de Yoga",
+        "provider": "Com Ludmila Azevedo e Raquel Peres.",
+        "description": "",
+        "image": "/assets/image-06.jpg"
+      },
+      {
+        "kicker": "Estudo continuado",
+        "title": "Grupos de Estudos de Yoga Somático",
+        "provider": "Com Raquel Peres.",
+        "description": "",
+        "image": "/assets/image-07.jpg"
+      },
+      {
+        "kicker": "Workshops",
+        "title": "“Ceder ao Chão” e “Segurança no Corpo”",
+        "provider": "Workshops com Sabrina Schwab.",
+        "description": "",
+        "image": "/assets/image-08.jpg"
+      },
+      {
+        "kicker": "Estudos",
+        "title": "Segurança no Corpo e nas Relações",
+        "provider": "Estudos com Sabrina Schwab.",
+        "description": "Estudos de segurança no corpo e segurança nas relações.",
+        "image": "/assets/image-09.jpg"
+      }
+    ]
+  },
+  "finance": {
+    "intro": "Uma carreira sustentável também precisa de cuidado com a vida financeira. Minha formação em Economia se conecta à realidade de quem trabalha com Yoga.",
+    "items": [
+      {
+        "title": "Planejamento financeiro",
+        "description": "Organização da vida financeira para trazer clareza sobre receitas, despesas, objetivos e decisões."
+      },
+      {
+        "title": "Carreira sustentável",
+        "description": "Ferramentas para professoras que desejam estruturar seus serviços e construir uma relação mais consciente com o dinheiro."
+      },
+      {
+        "title": "Temas e formatos",
+        "description": "Organização financeira, precificação de aulas, planejamento de renda e metas, cursos, workshops e encontros em grupo."
+      }
+    ]
+  },
+  "gallery": {
+    "intro": "Um pouco das aulas, encontros e experiências que compartilhamos.",
+    "images": [
+      {
+        "image": "/assets/image-10.jpg",
+        "alt": "Prática de Yoga em grupo"
+      },
+      {
+        "image": "/assets/image-11.jpg",
+        "alt": "Acompanhamento em Yoga Restaurativo"
+      },
+      {
+        "image": "/assets/image-12.jpg",
+        "alt": "Aula de Yoga em grupo"
+      },
+      {
+        "image": "/assets/image-13.jpg",
+        "alt": "Experiência de Yoga e som"
+      },
+      {
+        "image": "/assets/image-14.jpg",
+        "alt": "Prática de Yoga ao ar livre"
+      },
+      {
+        "image": "/assets/image-15.jpg",
+        "alt": "Aula de Yoga ao ar livre"
+      },
+      {
+        "image": "/assets/image-16.jpg",
+        "alt": "Prática de Vinyasa"
+      },
+      {
+        "image": "/assets/image-17.jpg",
+        "alt": "Aula de Yoga Restaurativo"
+      },
+      {
+        "image": "/assets/image-18.jpg",
+        "alt": "Prática restaurativa em grupo"
+      },
+      {
+        "image": "/assets/image-19.jpg",
+        "alt": "Prática de relaxamento com apoio"
+      }
+    ]
+  },
+  "contact": {
+    "intro": "Me conte o que você procura: uma aula regular, uma prática particular, um evento especial ou Yoga para sua equipe. Vamos encontrar o melhor formato.",
+    "whatsapp": "+55 11 97480-1090",
+    "whatsapp_url": "https://wa.me/5511974801090",
+    "instagram": "@yoga.comnati",
+    "instagram_url": "https://www.instagram.com/yoga.comnati/",
+    "email": "natalialagranha@gmail.com"
+  }
+}
