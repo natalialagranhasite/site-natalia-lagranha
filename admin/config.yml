@@ -1,13 +1,13 @@
 backend:
   name: turbo-github
   branch: main
-  turbo_site_id: COLE_AQUI_O_SITE_ID_DO_DECAP_TURBO
+  turbo_site_id: c7c39fef-e87e-45e2-8d0d-e8c0dedc4c2e
 
 media_folder: "assets/uploads"
 public_folder: "/assets/uploads"
 
-site_url: "https://SEU-SITE.pages.dev"
-display_url: "https://SEU-SITE.pages.dev"
+site_url: "https://yoganatalialagranha.pages.dev"
+display_url: "https://yoganatalialagranha.pages.dev"
 
 collections:
   - name: "site"
