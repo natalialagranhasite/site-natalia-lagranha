@@ -32,7 +32,8 @@ collections:
             fields:
               - {label: "Etiqueta", name: "eyebrow", widget: "string"}
               - {label: "Título", name: "title", widget: "string"}
-              - {label: "Frase de destaque", name: "art", widget: "string"}
+              - {label: "Foto da biografia", name: "image", widget: "image", required: false}
+              - {label: "Frase de destaque", name: "art", widget: "string", required: false}
               - label: "Parágrafos"
                 name: "paragraphs"
                 widget: "list"
