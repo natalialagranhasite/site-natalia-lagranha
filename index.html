@@ -53,6 +53,8 @@ section{padding:72px 0;background:var(--g)}
 .head p,.muted{color:var(--m)}
 .about{display:grid;grid-template-columns:.7fr 1.3fr;gap:42px;align-items:center}
 .art{min-height:280px;background:var(--g3);display:flex;align-items:end;padding:28px;font:32px/1.2 Georgia;color:var(--c)}
+.about-photo{position:relative;min-height:280px;padding:0;overflow:hidden;background:var(--g3)}
+.about-photo img{position:absolute;inset:0;width:100%;height:100%;min-height:280px;object-fit:cover;display:block}
 .about p{color:#e0e8e0}
 .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
 .card{background:var(--g2);border:1px solid var(--line);padding:24px;color:var(--c)}
@@ -369,7 +371,7 @@ function renderGallery(images){const viewport=document.querySelector('.gallery-v
 function renderAgenda(a){const groups=document.querySelector('.agenda-groups');if(groups){const group=(n,title,items)=>`<article class="agenda-group"><div class="agenda-group-title"><span class="agenda-mark">${n}</span><div><div class="agenda-label">Aulas regulares</div><h3>${title}</h3></div></div>${items.map(x=>`<div class="agenda-row"><div><strong>${esc(x.day)}</strong><small>${esc(x.place)}</small></div><b>${esc(x.time)}</b></div>`).join('')}</article>`;groups.innerHTML=group('01','Yoga Restaurativo',a.restorative)+group('02','Hot Yoga',a.hot)}const extra=document.querySelector('.agenda-extra');if(extra){const h=extra.querySelectorAll('p');if(h[0])h[0].textContent=a.online;if(h[1])h[1].textContent=a.events}}
 async function loadSiteContent(){try{const r=await fetch('content/site.json',{cache:'no-store'});if(!r.ok)return;const d=await r.json();
 const hero=document.querySelector('.hero');if(hero){hero.querySelector('.eyebrow').textContent=d.hero.eyebrow;hero.querySelector('h1').textContent=d.hero.title;hero.querySelector('p').textContent=d.hero.description;const img=hero.querySelector('.profile-photo img');if(img&&d.hero.profile_image)img.src=d.hero.profile_image}
-const about=document.querySelector('#sobre');if(about){about.querySelector('.art').textContent=d.about.art;const rhs=about.querySelector('.about>div:last-child');rhs.querySelector('.eyebrow').textContent=d.about.eyebrow;rhs.querySelector('h2').textContent=d.about.title;rhs.querySelectorAll('p').forEach((p,i)=>{if(d.about.paragraphs[i]!==undefined)p.textContent=d.about.paragraphs[i]})}
+const about=document.querySelector('#sobre');if(about){const art=about.querySelector('.art');if(art){if(d.about.image){art.classList.add('about-photo');art.innerHTML=`<img src="${esc(d.about.image)}" alt="Natalia Lagranha">`}else{art.classList.remove('about-photo');art.textContent=d.about.art||'Presença no corpo. Espaço para respirar.'}}const rhs=about.querySelector('.about>div:last-child');rhs.querySelector('.eyebrow').textContent=d.about.eyebrow;rhs.querySelector('h2').textContent=d.about.title;rhs.querySelectorAll('p').forEach((p,i)=>{if(d.about.paragraphs[i]!==undefined)p.textContent=d.about.paragraphs[i]})}
 const agenda=document.querySelector('#agenda');if(agenda){agenda.querySelector('.head p').textContent=d.agenda.intro;renderAgenda(d.agenda);const note=agenda.querySelector('.agenda-instagram');if(note)note.innerHTML=esc(d.agenda.weekend_note||'Acompanhe horários e novidades no Instagram.')+' <a href="https://www.instagram.com/yoga.comnati/" target="_blank" rel="noopener">'+esc(d.contact.instagram)+'</a>. Para aulas particulares, consulte disponibilidade pelo WhatsApp.'}
 const yoga=document.querySelector('#yoga');if(yoga){yoga.querySelector('.head p').textContent=d.services.intro;yoga.querySelector('.cards').outerHTML=cardGrid(d.services.items)}
 const exp=document.querySelector('#experiencias');if(exp){exp.querySelector('.head p').textContent=d.experiences.intro;exp.querySelector('.cards').outerHTML=cardGrid(d.experiences.items)}
@@ -382,4 +384,3 @@ loadSiteContent();
 </script>
 
 
-</body></html>
